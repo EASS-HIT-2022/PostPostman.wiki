@@ -1,0 +1,1 @@
+You can setup the whole app using docker compose created in PostPostman repo.
